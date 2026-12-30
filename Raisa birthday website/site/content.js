@@ -6,7 +6,7 @@
    ============================================================ */
 window.STORY = {
   name: "Raisa",
-  birthday: { month: 12, day: 31 },
+  birthday: { month: 12, day: 30 },
 
   // Leave empty for the built-in music-box melody,
   // or use your own song file, e.g. "our-song.mp3"
